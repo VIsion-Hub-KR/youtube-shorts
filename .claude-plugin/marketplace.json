@@ -1,0 +1,14 @@
+{
+  "name": "youtube-shorts",
+  "owner": {
+    "name": "VIsion-Hub-KR"
+  },
+  "description": "유튜브 숏츠 제작 스킬 1개를 담은 마켓플레이스",
+  "plugins": [
+    {
+      "name": "youtube-shorts",
+      "source": "./",
+      "description": "내 유튜브 본편에서 숏츠를 뽑아 세로로 다시 만들고, 본편 연결과 예약 업로드까지 하는 스킬 (macOS)"
+    }
+  ]
+}
